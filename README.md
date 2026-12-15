@@ -46,3 +46,27 @@ P6       8        2        19       11         9        9
 Espera promedio:    8.67
 Retorno promedio:   12.67
 Respuesta promedio: 5.00
+
+##Ejecucion 3 Ejemplo común
+
+roman@SistemasOperativos:~/SPE03_Paguay_Roman$ ./round_robin
+Ingrese el numero de procesos (1-10): 5
+Ingrese el quantum (q): 3
+Proceso 1 (nombre llegada rafaga): P1 0 6
+Proceso 2 (nombre llegada rafaga): P2 2 2
+Proceso 3 (nombre llegada rafaga): P3 3 8
+Proceso 4 (nombre llegada rafaga): P4 5 3
+Proceso 5 (nombre llegada rafaga): P5 7 4
+
+Gantt: P1[0-3] P2[3-5] P3[5-8] P1[8-11] P4[11-14] P5[14-17] P3[17-20] P5[20-21] P3[21-23]
+
+Proceso  Llegada  Rafaga   Fin      Retorno    Espera   Respuesta
+P1       0        6        11       11         5        0
+P2       2        2        5        3          1        1
+P3       3        8        23       20         12       2
+P4       5        3        14       9          6        6
+P5       7        4        21       14         10       7
+
+Espera promedio:    6.80
+Retorno promedio:   11.40
+Respuesta promedio: 3.20
